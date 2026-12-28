@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations | Dhriya Café</title>
+
+    <link rel="stylesheet" href="Cafe.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="menu-header">
+
+        <a href="index.html" class="cafe-logo">Dhriya</a>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="menu.html">MENU</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="reservation.html" class="active">RESERVATION</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="reservation-hero">
+
+        <p>YOUR TABLE AWAITS</p>
+
+        <h1>Reserve Your Table</h1>
+
+        <span>Make your moments special at Dhriya Café.</span>
+
+    </section>
+
+
+    <!-- RESERVATION INTRO -->
+
+    <section class="reservation-intro">
+
+        <p>A PLACE FOR BEAUTIFUL MOMENTS</p>
+
+        <h2>Let's Make It Special</h2>
+
+        <span>
+            Whether it's a casual coffee date, a family gathering
+            or a special celebration, we'd love to welcome you.
+        </span>
+
+    </section>
+
+
+    <!-- RESERVATION FORM -->
+
+    <section class="reservation-section">
+
+        <div class="reservation-container">
+
+            <div class="reservation-image">
+
+                <img
+                src="Images/Reservation.png"
+                alt="Elegant Dhriya Cafe dining area">
+
+                <div class="reservation-image-text">
+
+                    <p>DHRIYA CAFÉ</p>
+
+                    <h2>Good Food.<br>Beautiful Moments.</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="reservation-form-area">
+
+                <p class="form-subtitle">BOOK YOUR EXPERIENCE</p>
+
+                <h2>Table Reservation</h2>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="email">Email Address</label>
+
+                            <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="phone">Phone Number</label>
+
+                            <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter phone number"
+                            pattern="[0-9]{10}"
+                            maxlength="10"
+                            required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="date">Reservation Date</label>
+
+                            <input
+                            type="date"
+                            id="date"
+                            required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="time">Reservation Time</label>
+
+                            <select id="time" required>
+
+                                <option value="">Select time</option>
+                                <option>09:00 AM</option>
+                                <option>10:00 AM</option>
+                                <option>11:00 AM</option>
+                                <option>12:00 PM</option>
+                                <option>01:00 PM</option>
+                                <option>02:00 PM</option>
+                                <option>03:00 PM</option>
+                                <option>04:00 PM</option>
+                                <option>05:00 PM</option>
+                                <option>06:00 PM</option>
+                                <option>07:00 PM</option>
+                                <option>08:00 PM</option>
+                                <option>09:00 PM</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="guests">Number of Guests</label>
+
+                            <select id="guests" required>
+
+                                <option value="">Select guests</option>
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4 Guests</option>
+                                <option>5 Guests</option>
+                                <option>6 Guests</option>
+                                <option>7 Guests</option>
+                                <option>8 Guests</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="seating">Seating Preference</label>
+
+                            <select id="seating" required>
+
+                                <option value="">Choose seating</option>
+                                <option>Indoor Seating</option>
+                                <option>Outdoor Seating</option>
+                                <option>Window Seating</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="occasion">Special Occasion</label>
+
+                        <select id="occasion">
+
+                            <option value="">Select occasion (Optional)</option>
+                            <option>Birthday</option>
+                            <option>Anniversary</option>
+                            <option>Family Gathering</option>
+                            <option>Business Meeting</option>
+                            <option>Casual Visit</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Special Requests</label>
+
+                        <textarea
+                        id="message"
+                        rows="4"
+                        placeholder="Any special requests?"></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="reservation-btn">
+                        CONFIRM RESERVATION
+                    </button>
+
+                    <p id="bookingMessage"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESERVATION INFORMATION -->
+
+    <section class="reservation-info">
+
+        <div>
+            <h3>01</h3>
+            <h4>Choose Your Date</h4>
+            <p>Select your preferred date and time.</p>
+        </div>
+
+        <div>
+            <h3>02</h3>
+            <h4>Share Your Details</h4>
+            <p>Tell us about your reservation.</p>
+        </div>
+
+        <div>
+            <h3>03</h3>
+            <h4>Enjoy Your Visit</h4>
+            <p>We'll be happy to welcome you.</p>
+        </div>
+
+    </section>
+
+
+   
+    
+
+</body>
+</html>
